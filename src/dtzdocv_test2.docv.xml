@@ -17,6 +17,10 @@
       <TDFORMAT>*</TDFORMAT>
       <TDLINE>this is a docv version test text</TDLINE>
      </TLINE>
+     <TLINE>
+      <TDFORMAT>*</TDFORMAT>
+      <TDLINE>change to version 0004 balabdföjkasdlkjfbalösd</TDLINE>
+     </TLINE>
     </LINES>
    </DOC>
   </asx:values>
